@@ -756,7 +756,7 @@ CLS
 COLOR 1F
 ECHO +===================================================================+
 ECHO              AutoRun v.%ver% for %mn% Miner - by Acrefawn
-ECHO  USDT [TRON TRC20]: TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H
+ECHO  USDT [TRC20]: TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H
 ECHO  USDC [Solana]: H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV
 ECHO  BTC [Bitcoin]: 14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm
 ECHO  ZEC [Zcash]: t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L
@@ -852,7 +852,7 @@ EXIT /b
 CLS
 ECHO +===================================================================+
 ECHO              AutoRun v.%ver% for %mn% Miner - by Acrefawn
-ECHO  USDT [TRON TRC20]: TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H
+ECHO  USDT [TRC20]: TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H
 ECHO  USDC [Solana]: H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV
 ECHO  BTC [Bitcoin]: 14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm
 ECHO  ZEC [Zcash]: t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L
