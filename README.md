@@ -17,7 +17,7 @@ Opensource CMD/BAT file. **If you found or corrected an error, please contact me
 
 First of all I have to say, this script was developed for me and for my friends to make mining process easy and stable. This script monitors mining process for errors and takes some corrective measures depending on the issue that arises from the miner or hardware. After running this script personally to ensure stability, I decided to share this script with the community.
 
-Functionality is fully brought to the mind, everything works without problems and errors. I thank those who spent their time and helped me to make this script better. You worked for the common cause! The script is in active development. Feature requests, suggested changes and error corrections are welcomed by everyone.
+FarmWatchBot was developed to automate common mining watchdog tasks on Windows. I thank those who spent their time and helped me to make this script better. You worked for the common cause! FarmWatchBot is preserved as a historical project.
 
 If you use this script and find it helpful and it has stabilized your mining productivity, **please donate**. This is an open source project and you are not required to pay for it. When I ask for donations I’m not referring to monetary donations exclusively. You can donate with your **SHARES**, **LIKES** and **FEEDBACK** as well. Thank you very much!
 
@@ -91,12 +91,12 @@ For support **find me** on Telegram: http://t.me/acrefawn.
 
 **[https://vk.com/gpu_mining](https://vk.com/gpu_mining)**
 
-# **Premium:**
-If you interested in premium version, price is **10$** equivalent in any cryptocurrency from donations list. The premium version offers the user to use a certain range of commands via a telegram bot. This list includes such commands as:  **/alert, /config, /exit, /forget, /group, /info, /miner, /ping, /pool, /profile, /remember, /restart, /server, /shutdown, /startover, /status, /stop, /teamviewer, /anydesk, /online, /update**. And also receive notifications from the bot when the **Rig is offline**. Send **10$** equivalent in cryptocurrency to donation address and [contact me in Telegram](https://t.me/acrefawn) for further instructions.
+# **Premium archive:**
 
-**[Detailed documentation about premium commands.](https://docs.google.com/document/d/1LPFG3PbjhT1HyWZgj2aF0sjgqlp7v7lcPEGrj23GIsk/edit?usp=sharing)**
+The original paid Premium edition is now available as a historical source archive. It preserves the local Windows CMD watchdogs that were used to monitor mining rigs.
 
-**[Подробная документация о премиум командах.](https://docs.google.com/document/d/1UI1__t-ToZzKf35JCfFgeo1yQcRxwnsQfwXb03Wiv8k/edit?usp=sharing)**
+- [Premium archive and configuration](premium/README.md)
+- [Miner compatibility snapshot](premium/MINER-STATUS.md)
 
 # **Donations:**
 
