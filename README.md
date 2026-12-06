@@ -1,6 +1,6 @@
 # **Donations:**
 
-- **USDT (TRON (TRC20))** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
+- **USDT (TRC20)** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
 - **USDC (Solana)** `H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV`
 - **BTC (Bitcoin)** `14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm`
 - **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
