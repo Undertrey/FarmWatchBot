@@ -726,9 +726,11 @@ CLS
 COLOR 1F
 ECHO +===================================================================+
 ECHO              AutoRun v.%ver% for %mn% Miner - by Acrefawn
-ECHO             ETH: 0x4a98909270621531dda26de63679c1c6fdcf32ea
-ECHO                USDT: TDwbaARpdsoD36RpLPSyqxcF3JY8KncajY
-ECHO                 BTC: 1wdJBYkVromPoiYk82JfSGSSVVyFJnenB
+ECHO  USDT [TRON TRC20]: TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H
+ECHO  USDC [Solana]: H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV
+ECHO  BTC [Bitcoin]: 14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm
+ECHO  ZEC [Zcash]: t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L
+ECHO  ETH [Ethereum]: 0xaa7d6941200262354ea3eb286f8252f646f8e3af
 ECHO +===================================================[%Time%]===+
 ECHO Process %minerprocess% is running for %hrdiff%:%mediff%:%ssdiff% [%errorscounter%/%runtimeerrors%].
 ECHO Rig [%rigname%] group [%groupname%] using [%gpucount%/%gpus%] GPUs.
@@ -820,9 +822,11 @@ EXIT /b
 CLS
 ECHO +===================================================================+
 ECHO              AutoRun v.%ver% for %mn% Miner - by Acrefawn
-ECHO             ETH: 0x4a98909270621531dda26de63679c1c6fdcf32ea
-ECHO                USDT: TDwbaARpdsoD36RpLPSyqxcF3JY8KncajY
-ECHO                 BTC: 1wdJBYkVromPoiYk82JfSGSSVVyFJnenB
+ECHO  USDT [TRON TRC20]: TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H
+ECHO  USDC [Solana]: H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV
+ECHO  BTC [Bitcoin]: 14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm
+ECHO  ZEC [Zcash]: t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L
+ECHO  ETH [Ethereum]: 0xaa7d6941200262354ea3eb286f8252f646f8e3af
 EXIT /b
 :oclauch
 IF DEFINED ocprocessname IF DEFINED ocprocesspath IF %ocprogram% NEQ 0 (
