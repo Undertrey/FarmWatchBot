@@ -6,7 +6,7 @@
 - **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
 - **ETH (Ethereum)** `0xaa7d6941200262354ea3eb286f8252f646f8e3af`
 
-Use the network listed for each asset.
+Use the network listed for each asset. Use the addresses above even when a historical release download displays earlier details.
 
 # **Files:**
 **Ewbf Equihash** - *Ewbfautorun.bat*, **Dstm Equihash** - *Dstmautorun.bat*, **Claymore Equihash** - *ClayZECautorun.bat*, **Claymore CryptoNote** - *ClayXMRautorun.bat*, **Claymore NeoScrypt** - *ClayNSautorun.bat*, **Claymore Dagger-Hashimoto** - *ClayETHautorun.bat*, **Ethminer Dagger-Hashimoto** - *Ethrautorun.bat*, **Ccminer tpruvot, alexis (palgin), zealot enemy, KlausT** - *CCautorun.bat*, **Cast XMR CryptoNote** - *Castautorun.bat*, **Phoenix Ethash** - *Phnxautorun.bat*, **T-Rex Ethash** - *Trexautorun.bat*, **Gminer Ethash** - *Gmnrautorun.bat*
